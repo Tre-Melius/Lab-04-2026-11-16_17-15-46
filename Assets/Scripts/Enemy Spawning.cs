@@ -2,15 +2,28 @@ using UnityEngine;
 
 public class EnemySpawning : MonoBehaviour
 {
-    // Start is called once before the first execution of Update after the MonoBehaviour is created
+    [SerializeField] WaveConfigSO currentWave;
     void Start()
     {
+        SpawnEnemies();
+    }
+
+     void SpawnEnemies()
+    {
+        for (int i = 0; i < currentWave.GetEnemyCount(); i++)
+        {
+            Instantiate(
+                currentWave.GetEnemyPrefab(i),
+                currentWave.GetStartingWaypoint().position,
+                Quaternion.identity,
+                transform);
+        }
         
     }
 
-    // Update is called once per frame
-    void Update()
+    public WaveConfigSO GetCurrentWave()
     {
-        
+        return currentWave;
     }
 }
+
