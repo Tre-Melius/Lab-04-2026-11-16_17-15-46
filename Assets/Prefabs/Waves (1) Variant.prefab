@@ -8,6 +8,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 265468811796804402, guid: 30f8e4799d5d32b429a9d11fc994be77, type: 3}
+      propertyPath: TestEnemy
+      value: 
+      objectReference: {fileID: 11400000, guid: 09eabd7b5ae81244a86e376469a560bb, type: 2}
     - target: {fileID: 3471114943416225569, guid: 30f8e4799d5d32b429a9d11fc994be77, type: 3}
       propertyPath: m_Name
       value: Waves (1) Variant
@@ -52,7 +56,8 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 2390508266867834567, guid: 30f8e4799d5d32b429a9d11fc994be77, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
